@@ -29,15 +29,15 @@ Because spam is rare, accuracy alone is misleading, so I have also evaluated pre
 
 The first two models never flagged a real message, but let about a quarter of spam through. Using `class_weight="balanced"` caught 24 more spam messages at the cost of 8 false alarms. I chose it as the final model.
 
-## Limitations
+# Limitations
 - Trained on older English SMS data, so modern scams may be missed
 - Only uses word frequency, not context or sender information
 
-## How to run
+# How to run
 pip install -r requirements.txt
 streamlit run app.py
 
-## Files
+# Files
 - spam_detector.ipynb: data exploration, training and evaluation
 - app.py: Streamlit web app
 - spam_model.pkl, vectorizer.pkl: saved model and vectorizer
